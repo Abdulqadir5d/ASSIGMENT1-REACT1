@@ -116,7 +116,7 @@ function App() {
         {/* Task 2 */}
         <section className="dashboard-section">
           <SectionHeader 
-            title="Premium Products (Price > ₹45,000)"
+            title="Premium Products (Price > Rs 45,000)"
             description="High-end products sorted by price in descending order"
             count={expensiveProductsHighLow.length}
           />
