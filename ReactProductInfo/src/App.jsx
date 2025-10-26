@@ -173,7 +173,7 @@ function App() {
         <section className="dashboard-section">
           <SectionHeader 
             title="Price Comparison Analysis"
-            description={`Products categorized based on average price (₹${Math.round(averagePrice).toLocaleString()})`}
+            description={`Products categorized based on average price (Rs ${Math.round(averagePrice).toLocaleString()})`}
             count={productsWithAverageLabel.length}
           />
           <div className="products-grid">
